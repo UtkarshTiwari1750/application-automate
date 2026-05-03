@@ -1,0 +1,8 @@
+node_modules/
+dist/
+session/
+assets/
+*.env
+.env*
+applications.json
+package-lock.json

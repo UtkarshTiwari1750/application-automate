@@ -1,0 +1,23 @@
+{
+  "name": "linkedin-easy-apply",
+  "version": "1.0.0",
+  "description": "Production-grade LinkedIn Easy Apply automation",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "apply": "ts-node src/index.ts"
+  },
+  "dependencies": {
+    "playwright": "^1.44.0",
+    "commander": "^12.1.0",
+    "chalk": "^4.1.2",
+    "winston": "^3.13.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "typescript": "^5.4.5",
+    "ts-node": "^10.9.2"
+  }
+}
